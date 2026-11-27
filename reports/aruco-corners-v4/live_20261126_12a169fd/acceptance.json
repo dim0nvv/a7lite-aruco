@@ -1,0 +1,59 @@
+{
+  "elapsed_s": 600.0282287000446,
+  "frame_count": 25307,
+  "output_fps": 42.176349027490545,
+  "unique_input_fps": 42.176349027490545,
+  "fpga_fps": 42.17838766860682,
+  "delivery_fps": 51.36924985475723,
+  "distinct_crcs": 25307,
+  "integrity": true,
+  "throughput_pass": true,
+  "full_second_min": 40,
+  "full_seconds_below_40": 0,
+  "capture_delivery_to_uart_ms_p50_p95_max": [
+    37.98740002093837,
+    49.47203998453915,
+    62.80690000858158
+  ],
+  "fpga_ms_p50_p95_max": [
+    5.46438,
+    5.653742,
+    5.80408
+  ],
+  "detector_status": {
+    "0": 25307
+  },
+  "all_reported_ids": {
+    "7": 15692
+  },
+  "negative_first": 3636,
+  "negative_last": 4635,
+  "negative_count": 1000,
+  "negative_with_detections": 0,
+  "negative_sample_ids": [
+    3798,
+    3966,
+    4135,
+    4303,
+    4472
+  ],
+  "periodic_images": 173,
+  "eligible_side30": {
+    "labeled": 50,
+    "found": 50,
+    "corners": 200,
+    "median": 0.573589067112527,
+    "p95": 1.1609629597622422,
+    "max": 2.15046737584386
+  },
+  "manual_seeded": {
+    "labeled": 16,
+    "found": 16,
+    "corners": 64,
+    "median": 0.701294411767972,
+    "p95": 1.6494475159989066,
+    "max": 2.15046737584386
+  },
+  "opencv124_common_corners": 416,
+  "opencv124_p95": 1.425798742766432
+}

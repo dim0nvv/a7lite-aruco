@@ -1,0 +1,15 @@
+{
+  "project": ".",
+  "port": "COM8",
+  "bind": "169.254.85.89",
+  "ifindex": 22,
+  "seconds": 600,
+  "fps": 43.0,
+  "exposure": -10,
+  "gain": 5.0,
+  "bitstream": "firmware/a7lite_aruco_v4.bit",
+  "preview": true,
+  "width": 1280,
+  "height": 720,
+  "bitstream_sha256": "dddcc83ba6b370e5f553047b6375dbcbb694ff1ff21ad14f937c5bbbc31ec1d3"
+}
